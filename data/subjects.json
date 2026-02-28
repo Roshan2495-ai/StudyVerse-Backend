@@ -1,0 +1,20 @@
+[
+    {
+        "id": "math",
+        "name": "Mathematics",
+        "slug": "mathematics",
+        "classId": "10"
+    },
+    {
+        "id": "science",
+        "name": "Science",
+        "slug": "science",
+        "classId": "10"
+    },
+    {
+        "id": "math-1",
+        "name": "Mathematics",
+        "slug": "mathematics",
+        "classId": "1"
+    }
+]
